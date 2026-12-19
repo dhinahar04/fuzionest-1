@@ -1,3 +1,4 @@
+
 # DueBridge — Dealer Credit, Collections & Payment Management System
 
 **DueBridge** is a web-based B2B dealer credit, invoice, payment, and follow-up management system built for distributors and manufacturing companies. It replaces scattered spreadsheets with a centralized dashboard for tracking outstanding balances, overdue invoices, ageing buckets, payment commitments, and sales representative follow-ups.
